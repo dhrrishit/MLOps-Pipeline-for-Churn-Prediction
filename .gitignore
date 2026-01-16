@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build & dist
+build/
+dist/
+
+# Tests & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# MLflow local runs
+mlruns/
+
+# BentoML store (if present in repo)
+bentoml/
+
+# Prefect local data
+.prefect/
+
+# Generated data and reports
+src/data/*.csv
+src/monitoring/drift_report.html
+src/monitoring/metrics.prom
+
+# Logs
+*.log
